@@ -1,0 +1,35 @@
+.card{
+    border: 1px solid #d9f409ab;
+    border-radius: 8px;
+    padding: 16px;
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+
+   
+    
+}
+.card:hover{
+   
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    background-color:rgba(165, 42, 42, 0.49);
+}
+.Menu .card{
+    background-color: black !important;
+    color: white;
+     border: 1px solid #d9f409ab;
+    border-radius: 8px;
+    padding: 16px;
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+.btn:hover{
+    background-color:brown;
+
+}

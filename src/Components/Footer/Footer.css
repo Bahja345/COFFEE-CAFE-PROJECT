@@ -1,0 +1,50 @@
+.icons{
+    gap: 20px; 
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+}
+
+.icons:hover{
+   
+}
+
+
+.buttons{
+    gap: 20px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+   
+
+
+
+}
+.btn2{
+    box-shadow: green;
+     border: 1px solid #d9f409ab;
+     background-color: black;
+     color: white;
+     font-size: medium;
+}
+.btn2:hover{
+    background-color: green;
+    
+    cursor: pointer;
+    display: flex;
+}
+.copywrite{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+   
+}
+   
+
+.footer{
+    background-color: black !important;
+    color: white;
+}

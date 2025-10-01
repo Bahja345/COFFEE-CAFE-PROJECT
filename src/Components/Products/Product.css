@@ -1,0 +1,39 @@
+.price{
+    text-decoration: line-through;
+    font-size: small;
+}
+.products{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.h1{
+    text-align: center;
+    font-size: 54px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 400px;
+    width: 400px !important;
+}
+ .cards{
+    display: flex;
+    justify-content: space-around !important;
+    gap: 20px;
+    align-items: center;
+}
+.icons{
+    justify-content: center !important;
+    width: 10;
+    min-height: 10;
+}
+.stars{
+    justify-content: center;
+    align-items: center;
+    width: 10;
+    min-height: 10;
+}
